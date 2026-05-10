@@ -1,6 +1,6 @@
-# 📊 CADS-RSC — Data Science Projects
+# 📊 CADS-RSC — DSPS
 
-> A collection of data science projects covering classification, regression, data analysis, and visualization.
+> 
 
 ---
 
