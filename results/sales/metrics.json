@@ -1,0 +1,63 @@
+{
+  "rows": 200,
+  "train": 160,
+  "test": 40,
+  "cross_validation": {
+    "Mean sales": {
+      "rmse": 5.1034,
+      "rmse_sd": 0.5254,
+      "r2": -0.0481,
+      "r2_sd": 0.0758
+    },
+    "Linear": {
+      "rmse": 1.6638,
+      "rmse_sd": 0.3554,
+      "r2": 0.8823,
+      "r2_sd": 0.0533
+    },
+    "Linear with interactions": {
+      "rmse": 0.6618,
+      "rmse_sd": 0.2555,
+      "r2": 0.9807,
+      "r2_sd": 0.0134
+    },
+    "Random forest": {
+      "rmse": 0.8618,
+      "rmse_sd": 0.2099,
+      "r2": 0.9693,
+      "r2_sd": 0.0121
+    },
+    "Gradient boosting": {
+      "rmse": 0.8448,
+      "rmse_sd": 0.191,
+      "r2": 0.9701,
+      "r2_sd": 0.012
+    }
+  },
+  "chosen": "Linear with interactions",
+  "test_rmse": 0.6426,
+  "test_mae": 0.5262,
+  "test_r2": 0.9869,
+  "linear_slopes": {
+    "TV": {
+      "slope": 0.0458,
+      "low": 0.0421,
+      "high": 0.0494
+    },
+    "Radio": {
+      "slope": 0.1885,
+      "low": 0.1671,
+      "high": 0.2093
+    },
+    "Newspaper": {
+      "slope": -0.001,
+      "low": -0.0132,
+      "high": 0.0122
+    }
+  },
+  "correlation_with_sales": {
+    "TV": 0.7822,
+    "Radio": 0.5762,
+    "Newspaper": 0.2283
+  }
+}

@@ -1,0 +1,223 @@
+{
+  "rows": 740,
+  "regions": 28,
+  "first_month": "2019-05",
+  "last_month": "2020-06",
+  "monthly_rate": {
+    "2019-05": {
+      "Rural": 6.3062,
+      "Urban": 8.5944,
+      "All": 7.0379
+    },
+    "2019-06": {
+      "Rural": 7.7015,
+      "Urban": 8.2498,
+      "All": 7.8779
+    },
+    "2019-07": {
+      "Rural": 6.9152,
+      "Urban": 8.3364,
+      "All": 7.3668
+    },
+    "2019-08": {
+      "Rural": 7.492,
+      "Urban": 9.3452,
+      "All": 8.0806
+    },
+    "2019-09": {
+      "Rural": 5.9058,
+      "Urban": 9.568,
+      "All": 7.0756
+    },
+    "2019-10": {
+      "Rural": 8.0366,
+      "Urban": 8.2538,
+      "All": 8.1058
+    },
+    "2019-11": {
+      "Rural": 6.465,
+      "Urban": 8.8987,
+      "All": 7.246
+    },
+    "2019-12": {
+      "Rural": 7.0742,
+      "Urban": 9.0527,
+      "All": 7.7259
+    },
+    "2020-01": {
+      "Rural": 6.078,
+      "Urban": 9.7208,
+      "All": 7.2355
+    },
+    "2020-02": {
+      "Rural": 7.3648,
+      "Urban": 8.6556,
+      "All": 7.7773
+    },
+    "2020-03": {
+      "Rural": 8.3292,
+      "Urban": 9.4068,
+      "All": 8.675
+    },
+    "2020-04": {
+      "Rural": 23.5553,
+      "Urban": 25.4809,
+      "All": 24.1553
+    },
+    "2020-05": {
+      "Rural": 22.5707,
+      "Urban": 25.865,
+      "All": 23.5678
+    },
+    "2020-06": {
+      "Rural": 10.5791,
+      "Urban": 12.0692,
+      "All": 11.0438
+    }
+  },
+  "states_compared": 27,
+  "states_with_increase": 26,
+  "median_change_points": 11.4793,
+  "median_change_95_interval": [
+    5.066,
+    16.1383
+  ],
+  "wilcoxon_p": 0.0,
+  "states": {
+    "Puducherry": {
+      "before": 1.8727,
+      "lockdown": 75.5566,
+      "change": 73.6839
+    },
+    "Jharkhand": {
+      "before": 11.8231,
+      "lockdown": 53.1814,
+      "change": 41.3583
+    },
+    "Tamil Nadu": {
+      "before": 2.8257,
+      "lockdown": 41.9104,
+      "change": 39.0847
+    },
+    "Bihar": {
+      "before": 11.4554,
+      "lockdown": 46.3951,
+      "change": 34.9396
+    },
+    "Karnataka": {
+      "before": 3.2841,
+      "lockdown": 25.0713,
+      "change": 21.7872
+    },
+    "Telangana": {
+      "before": 4.7319,
+      "lockdown": 22.1227,
+      "change": 17.3908
+    },
+    "Haryana": {
+      "before": 22.6567,
+      "lockdown": 39.6115,
+      "change": 16.9548
+    },
+    "Delhi": {
+      "before": 15.156,
+      "lockdown": 32.0777,
+      "change": 16.9217
+    },
+    "Kerala": {
+      "before": 7.0723,
+      "lockdown": 23.2106,
+      "change": 16.1383
+    },
+    "Madhya Pradesh": {
+      "before": 4.2937,
+      "lockdown": 20.2025,
+      "change": 15.9088
+    },
+    "Andhra Pradesh": {
+      "before": 4.6781,
+      "lockdown": 18.931,
+      "change": 14.253
+    },
+    "Maharashtra": {
+      "before": 5.1025,
+      "lockdown": 18.643,
+      "change": 13.5405
+    },
+    "Odisha": {
+      "before": 3.7309,
+      "lockdown": 15.3888,
+      "change": 11.6579
+    },
+    "Uttar Pradesh": {
+      "before": 9.7154,
+      "lockdown": 21.1947,
+      "change": 11.4793
+    },
+    "West Bengal": {
+      "before": 6.2439,
+      "lockdown": 17.411,
+      "change": 11.167
+    },
+    "Gujarat": {
+      "before": 5.1175,
+      "lockdown": 16.06,
+      "change": 10.9425
+    },
+    "Punjab": {
+      "before": 10.5056,
+      "lockdown": 20.4246,
+      "change": 9.9191
+    },
+    "Goa": {
+      "before": 9.4843,
+      "lockdown": 14.7681,
+      "change": 5.2838
+    },
+    "Meghalaya": {
+      "before": 2.7184,
+      "lockdown": 7.7844,
+      "change": 5.066
+    },
+    "Assam": {
+      "before": 5.0883,
+      "lockdown": 9.4254,
+      "change": 4.3371
+    },
+    "Rajasthan": {
+      "before": 11.8912,
+      "lockdown": 15.7504,
+      "change": 3.8592
+    },
+    "Himachal Pradesh": {
+      "before": 17.6452,
+      "lockdown": 20.1721,
+      "change": 2.5269
+    },
+    "Uttarakhand": {
+      "before": 5.2409,
+      "lockdown": 7.2458,
+      "change": 2.005
+    },
+    "Sikkim": {
+      "before": 6.3673,
+      "lockdown": 7.503,
+      "change": 1.1358
+    },
+    "Tripura": {
+      "before": 28.3462,
+      "lockdown": 28.7747,
+      "change": 0.4285
+    },
+    "Chhattisgarh": {
+      "before": 7.2591,
+      "lockdown": 7.2795,
+      "change": 0.0204
+    },
+    "Jammu & Kashmir": {
+      "before": 16.8006,
+      "lockdown": 5.22,
+      "change": -11.5805
+    }
+  }
+}

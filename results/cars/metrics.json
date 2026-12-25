@@ -1,0 +1,72 @@
+{
+  "rows": 299,
+  "vehicle_models": 97,
+  "train": 229,
+  "test": 70,
+  "cross_validation_unseen_vehicle_models": {
+    "Median price": {
+      "mae": 3.2698,
+      "mae_sd": 1.3388,
+      "r2": -0.0644,
+      "r2_sd": 0.0932
+    },
+    "Ridge regression": {
+      "mae": 0.7931,
+      "mae_sd": 0.2481,
+      "r2": 0.837,
+      "r2_sd": 0.1527
+    },
+    "Random forest": {
+      "mae": 1.0686,
+      "mae_sd": 0.7641,
+      "r2": 0.7562,
+      "r2_sd": 0.1234
+    },
+    "Gradient boosting": {
+      "mae": 1.0006,
+      "mae_sd": 0.7667,
+      "r2": 0.8024,
+      "r2_sd": 0.1443
+    }
+  },
+  "cross_validation_random_rows": {
+    "Median price": {
+      "mae": 3.256,
+      "mae_sd": 0.2855,
+      "r2": -0.0533,
+      "r2_sd": 0.0572
+    },
+    "Ridge regression": {
+      "mae": 0.807,
+      "mae_sd": 0.2627,
+      "r2": 0.8134,
+      "r2_sd": 0.252
+    },
+    "Random forest": {
+      "mae": 0.6644,
+      "mae_sd": 0.2317,
+      "r2": 0.8851,
+      "r2_sd": 0.0812
+    },
+    "Gradient boosting": {
+      "mae": 0.6154,
+      "mae_sd": 0.2092,
+      "r2": 0.9063,
+      "r2_sd": 0.0877
+    }
+  },
+  "chosen": "Ridge regression",
+  "test_mae_lakh": 1.3202,
+  "test_median_percent_error": 18.8908,
+  "test_r2": 0.8383,
+  "test_mae_lakh_median_price": 3.4954,
+  "error_increase_when_shuffled_lakh": {
+    "Present_Price": 3.168,
+    "Age": 1.0108,
+    "Transmission": 0.1943,
+    "Selling_type": 0.0369,
+    "Owner": 0.013,
+    "Fuel_Type": 0.01,
+    "Driven_kms": -0.0426
+  }
+}

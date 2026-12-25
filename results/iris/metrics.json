@@ -1,0 +1,61 @@
+{
+  "rows": 150,
+  "train": 120,
+  "test": 30,
+  "cross_validation": {
+    "Most frequent class": {
+      "accuracy": 0.3333,
+      "accuracy_sd": 0.0
+    },
+    "Decision tree": {
+      "accuracy": 0.945,
+      "accuracy_sd": 0.0412
+    },
+    "Random forest": {
+      "accuracy": 0.9517,
+      "accuracy_sd": 0.0333
+    },
+    "Nearest neighbours": {
+      "accuracy": 0.9567,
+      "accuracy_sd": 0.035
+    },
+    "Support vector machine": {
+      "accuracy": 0.965,
+      "accuracy_sd": 0.0333
+    },
+    "Logistic regression": {
+      "accuracy": 0.9583,
+      "accuracy_sd": 0.034
+    }
+  },
+  "chosen": "Support vector machine",
+  "test_accuracy": 0.9667,
+  "test_correct": 29,
+  "test_accuracy_95_interval": [
+    0.8333,
+    0.9941
+  ],
+  "test_macro_f1": 0.9666,
+  "species": [
+    "setosa",
+    "versicolor",
+    "virginica"
+  ],
+  "confusion_matrix": [
+    [
+      10,
+      0,
+      0
+    ],
+    [
+      0,
+      9,
+      1
+    ],
+    [
+      0,
+      0,
+      10
+    ]
+  ]
+}
